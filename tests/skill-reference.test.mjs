@@ -96,6 +96,20 @@ describe('skill reference authoring contracts', () => {
     assert.match(reviewer, /If the pair is missing or mismatched, judge only what the current capture proves/);
   });
 
+  it('requires current greenfield evidence in both review paths and recaptures a missing named file', () => {
+    const greenfield = readFileSync(join(ROOT, 'skill/reference/greenfield-public-web.md'), 'utf-8');
+    const evidence = readFileSync(join(ROOT, 'skill/reference/finish-evidence.md'), 'utf-8');
+    const reviewer = readFileSync(join(ROOT, 'skill/agents/impeccable-finish-reviewer.md'), 'utf-8');
+    const [fullReview, verdictPass] = reviewer.split('## Verdict Pass\n');
+
+    assert.match(greenfield, /greenfield checks/);
+    assert.match(evidence, /Rerun affected greenfield checks/);
+    assert.match(fullReview, /A named required capture that is missing must be recaptured/);
+    assert.match(fullReview, /Failed or unverified required greenfield checks are material findings/);
+    assert.match(verdictPass, /return only the check 0 recapture response/);
+    assert.match(verdictPass, /Keep failed or unverified required greenfield checks open/);
+  });
+
   it('skips the detector and its degraded banner on native critique targets', () => {
     const critique = readFileSync(join(ROOT, 'skill/reference/critique.md'), 'utf-8').replace(/\r\n?/g, '\n');
     const orchestration = critique.match(/### Assessment Orchestration\n([\s\S]*?)\n<codex>/)?.[1] ?? '';

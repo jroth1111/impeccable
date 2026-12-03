@@ -8,11 +8,11 @@ Identify the primary visitor task, the content the site can actually publish, an
 
 ## Choose the structure
 
-Use one set of assets and copy across three materially different opening compositions. Compare a focal item, a short sequence, and a task-led opening when those structures make sense for the brief. Show the same phone and desktop viewports for all three. Keep the primary action and information equally accessible. Compare the three on task clarity, visual specificity and the ability to deliver within the project budget. Record the chosen composition, its focal element, primary action and publishable asset. Use this decision for implementation. Save the approved visual rules in the project’s one DESIGN.md after the opening renders.
+When the direction is open, use one set of assets and copy across materially different compositions in Impeccable’s decision round. A focal item, a short sequence and a task-led opening are options when the brief supports them. Compare task clarity, visual specificity and delivery cost at the same phone and desktop sizes. Record the selected composition, focal element, primary action and publishable asset in the surface brief.
 
 ## Build one opening in the real stack
 
-Render the selected opening as HTML and CSS on the actual route or a minimal route in the production stack. Use the eventual responsive image pipeline and fallback state. Check the full first screen on a phone before building supporting sections. A photo failure should leave the headline, essential facts and primary action usable. Capture the successful crop and the failed-image state. Carry the accepted color and type roles, crop rules, spacing and motion behavior into DESIGN.md. Keep the route-specific decision in the surface brief.
+Render the selected opening as HTML and CSS on the actual route or a minimal route in the production stack. Use the eventual responsive image pipeline and fallback state. Check the full first screen on a phone before building supporting sections. A photo failure should leave the headline, essential facts and primary action usable. Capture the successful crop and the failed-image state. After review, use Impeccable’s design-system handoff for reusable visual rules, with route decisions in the surface brief.
 
 ## Review the render before looking at lint
 
@@ -27,7 +27,7 @@ For a material correction, [keep the reviewed captures and compare the corrected
 - Make the page useful as HTML before JavaScript loads. Use sized responsive media and prefer native disclosure for optional details. Use motion when it explains a change of state and keep that change immediately reversible.
 - Check the project’s actual performance limits against the emitted build and the intended hosting path. Record the initial network payload and optional media separately. Use the project’s own cache and publication rules for withdrawable content.
 - Measure performance separately from layout and copy. Record compressed bytes, request count and selected image dimensions on a cold load under the project’s agreed conditions. Compare repeated local measurements under the same setup and report field data separately.
-- Record each mandatory check as passed, failed or unverified, with the route, viewport and observed result. A broken primary action, unsupported factual claim, failed required accessibility check or breached project budget blocks release. A skipped run or a stop with open findings leaves those checks unverified. Report advisory findings separately.
+- Record each mandatory check as passed, failed or unverified, with the route, viewport and evidence. The finish reviewer keeps failed and unverified mandatory checks open. Rerun affected checks after corrections and report advisory findings separately.
 
 ## Verify that the workflow adds value
 

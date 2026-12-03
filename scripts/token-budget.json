@@ -88,6 +88,16 @@
       ],
       "max": 71000
     },
+    "build-greenfield": {
+      "loads": [
+        "SKILL.src.md",
+        "reference/new-work.md",
+        "reference/new-work-world.md",
+        "reference/greenfield-public-web.md",
+        "reference/craft-floor.md"
+      ],
+      "max": 74600
+    },
     "first-run": {
       "loads": [
         "SKILL.src.md",
