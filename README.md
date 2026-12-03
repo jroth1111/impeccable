@@ -10,6 +10,8 @@ npx impeccable install
 
 Reload your coding tool, then run `/impeccable init` in your agent (`$impeccable init` on Codex).
 
+For a new public website, see the [greenfield design playbook](docs/greenfield-design.md) for choosing and verifying the opening in your project's stack.
+
 Works with Claude Code, Cursor, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, Grok Build, OpenCode, Google Antigravity, Kiro, Trae, Rovo Dev, Qoder, Mistral Vibe, Pi, Hermes Agent, DeepSeek Harness, Veto, and Muse. Full docs live at [impeccable.style/docs](https://impeccable.style/docs).
 
 | Without Impeccable | With Impeccable |

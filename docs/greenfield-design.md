@@ -1,6 +1,6 @@
 # Greenfield design for public websites
 
-Use this playbook with Impeccable when a public website has a clear visitor task and an open visual direction. Start with Impeccable’s [new visual work workflow](../skill/reference/new-work.md). The brief supplies the visitor task and delivery limits. Use Impeccable’s new-work workflow to record one direction for the route. Use the checks below to verify the resulting page in the project’s own stack.
+Use Impeccable’s [new visual work workflow](../skill/reference/new-work.md) for the first visitor-facing route of a greenfield public website. The [greenfield reference](../skill/reference/greenfield-public-web.md) runs inside its existing discovery, concept decision, implementation and finish stages. For a published install that predates this source change, give the agent this page and ask it to apply the reference during new work.
 
 ## Start with material from the subject
 

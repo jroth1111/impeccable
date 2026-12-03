@@ -1,8 +1,8 @@
 # New visual work
 
-Use this flow for a new surface or a replacement visual identity. PRODUCT.md owns product truth. DESIGN.md owns durable visual decisions. A surface brief keeps strategy that belongs to one route or artifact. Complete [init.md](init.md) first when PRODUCT.md is missing; a missing DESIGN.md does not route back to init.
+PRODUCT.md owns product truth, DESIGN.md owns durable visual decisions, and the surface brief owns route strategy. Run [init.md](init.md) if PRODUCT.md is missing. A missing DESIGN.md alone does not trigger init.
 
-For a chosen comp’s region map, see [region-map.md](region-map.md) for the command sequence and schema.
+See [region-map.md](region-map.md) for comp mapping. For a greenfield public site's first visitor route, load [greenfield-public-web.md](greenfield-public-web.md).
 
 ## 1. Decide what is already true
 
