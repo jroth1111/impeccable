@@ -4,15 +4,15 @@ Use this reference for the first public website route when the visual direction 
 
 ## Discovery and direction
 
-- Record the visitor's primary task, the facts the site can publish, its required launch states, the assets available for publication, and any existing delivery limits. Use the parent discovery round for gaps that change this route. Carry confirmed facts and the unresolved ones into the surface brief.
-- Derive the competing compositions from the subject. For example, compare one focal object, a short sequence, and a task-led opening where the same content genuinely supports all three. In the existing decision round, keep approved copy, asset pool, and viewport constant so the user can judge the structure. Mark any synthetic material as prototype-only. Keep each concept's primary action equally usable.
-- Put the selected subject, primary action, source assets, missing-asset behavior, and applicable budgets into the existing direction contract. A missing publishable photograph can yield an intentional type-led opening with verified copy. Preserve the visitor task in every state.
+- Record the visitor task, publishable facts and assets, launch states and delivery limits. Use the parent discovery round for gaps that affect this route. Name the confirmed and unresolved facts.
+- For each useful reference, record its source, the specific design decision it informs and what the visitor should see or do as a result. Use that evidence to compose around the site's own subject and content. Compare compositions in the existing decision round using the same approved copy, asset pool and viewport. Mark synthetic material as prototype-only.
+- Put the subject, action, asset fallback and budgets in the direction contract. Use an intentional type-led opening with verified copy when the needed photograph is unavailable.
 
 ## First implementation slice
 
-Build the chosen opening in the project's actual routing, styling, and rendering stack. Use its real asset delivery path where available. Respect the approved comp and any open build phase. As soon as the opening runs, inspect it on a representative phone and desktop before expanding supporting sections. Check that the subject is identifiable, the primary action is reachable, and the image crop preserves the detail doing the design work. Missing media needs a deliberate layout that keeps the facts and action usable.
+Build the opening in the actual stack and media pipeline. Respect the approved comp and open build phases. Review the opening on phone and desktop before expanding. Check the focal subject, primary action and important crop details. Keep the facts and action usable when media fails.
 
-Prefer working links, native controls, and appropriately sized responsive media. Add motion when it explains a change of state or carries an approved visual idea. Keep essential content available with reduced motion, and check the basic task without JavaScript when the project expects progressive enhancement.
+Prefer native controls and sized responsive media. If motion carries an approved visual idea, first verify a still that communicates the result. Rehearse the actual interaction at phone and desktop sizes. Inspect the opening, state change, and settled result, plus the reset or interruption where applicable. Check the reduced-motion alternative as a usable screen. Include the corresponding frames and observed behavior in the existing review packet. Check the basic task without JavaScript when progressive enhancement is required.
 
 ## Evidence for the finish review
 

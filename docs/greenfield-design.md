@@ -18,6 +18,8 @@ Render the selected opening as HTML and CSS on the actual route or a minimal rou
 
 Read the first phone and desktop captures without consulting detector output. Name the detail a visitor could remember and locate the primary action in both. Review asset credit, factual copy and how the composition survives a missing image. Then run the project’s existing automated checks. Treat any additional specialist lint as advice and reproduce the finding before allowing it to change the approved design.
 
+For a material correction, [keep the reviewed captures and compare the corrected page under the same conditions](../skill/reference/finish-evidence.md). If a signature animation ships, review the still, the important transitions and the reduced-motion view on the actual route.
+
 ## Verify the page visitors will receive
 
 - Check representative phone, tablet and desktop widths and the minimum supported width. Capture the opening and the key task state at each relevant size.
@@ -32,3 +34,5 @@ Read the first phone and desktop captures without consulting detector output. Na
 If comparing against the upstream workflow, hold the model, reference assets, brief, stack and iteration budget fixed within each coding agent. Compare the first screens without skill labels, then test the live action and the same failure states. Record median cost and payload and any direction-specific rework. Keep the extra checkpoint only when it improves recall or catches a material defect without making the main task harder.
 
 This playbook adapts subject-led design from [Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md), the opening-screen checkpoint from [Hallmark Custom](https://github.com/Nutlope/hallmark/blob/main/skills/hallmark/references/direction.md), browser checks from [Taste](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md), durable documentation from [Google DESIGN.md](https://github.com/google-labs-code/design.md), and interaction guidance from [Emil Kowalski](https://github.com/emilkowalski/skills/blob/main/skills/animate/SKILL.md). It uses the browser available to the project and requires no additional design plugin.
+
+For the source comparison, selection decisions and validation, see [Visual refinement synthesis](visual-refinement-synthesis.md).

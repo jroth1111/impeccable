@@ -81,6 +81,21 @@ describe('skill reference authoring contracts', () => {
     assert.match(documenter, /no choice arrived, write nothing/);
   });
 
+  it('carries comparable evidence from a visual fix into the existing verdict pass', () => {
+    const newWork = readFileSync(join(ROOT, 'skill/reference/new-work.md'), 'utf-8');
+    const evidence = readFileSync(join(ROOT, 'skill/reference/finish-evidence.md'), 'utf-8');
+    const reviewer = readFileSync(join(ROOT, 'skill/agents/impeccable-finish-reviewer.md'), 'utf-8');
+    const finish = newWork.split('## 7. Inspect and finish')[1];
+
+    assert.ok(finish.indexOf('](finish-evidence.md)') > -1);
+    assert.ok(finish.indexOf('](finish-evidence.md)') < finish.indexOf('apply the material fixes'));
+    assert.match(evidence, /Before editing.*\.impeccable\/review\/before\//);
+    assert.match(evidence, /same route, viewport, scroll position and UI state/);
+    assert.match(evidence, /user's time or correction limit/);
+    assert.match(reviewer, /compare the supplied before and after captures/);
+    assert.match(reviewer, /If the pair is missing or mismatched, judge only what the current capture proves/);
+  });
+
   it('skips the detector and its degraded banner on native critique targets', () => {
     const critique = readFileSync(join(ROOT, 'skill/reference/critique.md'), 'utf-8').replace(/\r\n?/g, '\n');
     const orchestration = critique.match(/### Assessment Orchestration\n([\s\S]*?)\n<codex>/)?.[1] ?? '';
