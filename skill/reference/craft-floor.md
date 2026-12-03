@@ -18,7 +18,7 @@ Check these together in each batched look at the render (web: `{{scripts_path}}/
 
 ## Refuse
 
-Category defaults, not bans (except where marked ban): the brief can earn them; unchosen, rewrite the element.
+Category defaults, not bans (except where marked ban): the brief can earn them, and so can a direction contract that names the device and the world's reason for it (a mood word such as editorial, bold, or premium names nothing); unchosen, rewrite the element.
 
 Page scaffolds:
 

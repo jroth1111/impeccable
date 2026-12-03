@@ -4,7 +4,7 @@
     "SKILL.src.md": 7500,
     "agents/impeccable-asset-producer.md": 9000,
     "agents/impeccable-documenter.md": 4000,
-    "agents/impeccable-finish-reviewer.md": 17000,
+    "agents/impeccable-finish-reviewer.md": 18500,
     "agents/impeccable-manual-edit-applier.md": 8000,
     "agents/impeccable-motion-reviewer.md": 6750,
     "reference/adapt.md": 12000,
@@ -40,7 +40,7 @@
     "reference/mode-read.md": 4750,
     "reference/new-work-comp.md": 15500,
     "reference/new-work-world.md": 21250,
-    "reference/new-work.md": 35900,
+    "reference/new-work.md": 40250,
     "reference/onboard.md": 8500,
     "reference/operate.md": 5500,
     "reference/optimize.md": 8000,
@@ -75,7 +75,7 @@
         "reference/new-work.md",
         "reference/craft-floor.md"
       ],
-      "max": 50500
+      "max": 54250
     },
     "build-new-world": {
       "loads": [
@@ -84,7 +84,7 @@
         "reference/new-work-world.md",
         "reference/craft-floor.md"
       ],
-      "max": 71000
+      "max": 74750
     },
     "first-run": {
       "loads": [

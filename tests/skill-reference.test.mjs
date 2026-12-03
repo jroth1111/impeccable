@@ -27,10 +27,10 @@ describe('skill reference authoring contracts', () => {
     assert.match(recordDecision, /development-only contract/);
     assert.match(recordDecision, /under `## Direction contract` in the relevant surface brief/);
     assert.match(recordDecision, /read the brief once more/i);
-    assert.match(recordDecision, /all six contract blocks and the seed reference/);
+    assert.match(recordDecision, /all seven contract blocks and the seed reference/);
     assert.match(recordDecision, /SEED REFERENCE concept-seed printed .*never the raw seed key/);
 
-    for (const block of ['THESIS', 'OWN-WORLD', 'STORY', 'FIRST VIEWPORT', 'FORM', 'FINISH']) {
+    for (const block of ['THESIS', 'OWN-WORLD', 'LEDGER', 'STORY', 'FIRST VIEWPORT', 'FORM', 'FINISH']) {
       assert.match(recordDecision, new RegExp(`${block}:`));
     }
 
@@ -211,6 +211,29 @@ describe('skill reference authoring contracts', () => {
     assert.match(tours, /Driver\.js/);
     assert.match(tours, /React Joyride/);
     assert.doesNotMatch(tours, /Intro\.js|Shepherd\.js/);
+  });
+
+  it('binds the rendition: ledger, spine, code-led first-viewport gate, and the reviewer checks that read them', () => {
+    const newWork = readFileSync(join(ROOT, 'skill/reference/new-work.md'), 'utf-8').replace(/\r\n?/g, '\n');
+    const reviewer = readFileSync(join(ROOT, 'skill/agents/impeccable-finish-reviewer.md'), 'utf-8');
+    const floor = readFileSync(join(ROOT, 'skill/reference/craft-floor.md'), 'utf-8');
+
+    assert.match(newWork, /<!-- rule:skill-stock-rendition -->/);
+    assert.match(newWork, /lines that keep the stock unasked mean the direction is chosen but not yet rendered/);
+    assert.match(newWork, /<!-- rule:skill-story-is-the-spine -->/);
+
+    const gate = newWork.match(/### Code-led: the first viewport is the gate\n([\s\S]*?)<!-- rule:skill-code-led-first-viewport-gate -->/)?.[1] ?? '';
+    assert.match(gate, /--capture \.impeccable\/review\/first-viewport/);
+    assert.match(gate, /`scope: first-viewport`/);
+    assert.match(gate, /fresh and unforked/);
+    assert.match(gate, /outside the finish round's budget/);
+
+    assert.match(reviewer, /## First-viewport scope\n\nWhen the packet says `scope: first-viewport`/);
+    assert.match(reviewer, /\*\*Seen before:\*\*/);
+    assert.match(reviewer, /\*\*Carried:\*\*/);
+    assert.match(reviewer, /Hold every LEDGER line's departure against the captures/);
+    assert.match(reviewer, /a mood word in the contract licenses nothing/);
+    assert.match(floor, /a direction contract that names the device and the world's reason for it/);
   });
 
   it('keeps audit score-table dimensions aligned with their numbered sections', () => {
